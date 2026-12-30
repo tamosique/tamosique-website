@@ -1,3 +1,10 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/page-3",
+      "destination": "/things#cold-swim",
+      "permanent": false
+    }
+  ]
 }
