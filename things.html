@@ -66,7 +66,7 @@
 <article class="card" data-asin="B084614HBF"><img src="img/things/cap-fiddler-brixton.jpg" width="560" height="560" loading="lazy" alt="Fiddler Cap von Brixton"><h3>Fiddler Cap von Brixton</h3><p>Ein bisschen französisch, passt zu fast allem.</p></article>
 <article class="card" data-asin="B08YC5KJZX"><img src="img/things/cap-ny-yankees.jpg" width="560" height="560" loading="lazy" alt="NY Yankees Cap von ’47"><h3>NY Yankees Cap von ’47</h3><p>In Olivgrün, für schnelle Tage.</p></article>
 <article class="card" data-asin="B0BBPLNLZW"><img src="img/things/merinoschal-nytted.jpg" width="560" height="560" loading="lazy" alt="Merinoschal NYTTED"><h3>Merinoschal NYTTED</h3><p>Schwarz, schlicht, warm.</p></article>
-<article class="card" data-asin="B0DFVFSMFF"><img src="img/things/karl-kani-hoodie.jpg" width="560" height="560" loading="lazy" alt="Karl Kani Hoodie"><h3>Karl Kani Hoodie</h3><p>Oversized und gemütlich. Auf dem Bild in Grün, der Link führt zum schwarzen.</p></article>
+<article class="card" data-asin="" data-link="https://link.amazon/B00N6SFew"><img src="img/things/karl-kani-hoodie.jpg" width="560" height="560" loading="lazy" alt="Karl Kani Hoodie"><h3>Karl Kani Hoodie</h3><p>Oversized und gemütlich.</p></article>
 <article class="card" data-asin="B09JKSP9DV"><img src="img/things/roxy-badeanzug.jpg" width="560" height="560" loading="lazy" alt="Roxy Bikinitop"><h3>Roxy Bikinitop</h3><p>Für aktive Tage am Wasser.</p></article>
 <article class="card" data-asin="B08VRQ2YDZ"><img src="img/things/wasserschuhe.jpg" width="560" height="560" loading="lazy" alt="Wasserschuhe"><h3>Wasserschuhe</h3><p>Für steinige Strände.</p></article>
 </div></div></section>
@@ -79,11 +79,11 @@
 <script>
 {
 // Partner-ID nur hier eintragen. Ohne ID zeigt die Seite keine Amazon-Links.
-// Die Produktnummer steht je Produkt oben in data-asin.
+// Die Produktnummer steht je Produkt oben in data-asin, ein fertiger Partnerlink in data-link.
 const PARTNER_ID='tamosique0d-21';
 if(PARTNER_ID){
-  const c=[...document.querySelectorAll('[data-asin]')].filter(e=>e.dataset.asin);
-  c.forEach(e=>{const a=document.createElement('a');a.className='more';a.href='https://www.amazon.de/dp/'+e.dataset.asin+'?tag='+PARTNER_ID;a.rel='sponsored nofollow noopener';a.target='_blank';a.textContent='Zu Amazon (Anzeige)';a.setAttribute('aria-label',e.querySelector('h3').textContent+' bei Amazon');e.append(a)});
+  const c=[...document.querySelectorAll('[data-asin]')].filter(e=>e.dataset.asin||e.dataset.link);
+  c.forEach(e=>{const a=document.createElement('a');a.className='more';a.href=e.dataset.link||'https://www.amazon.de/dp/'+e.dataset.asin+'?tag='+PARTNER_ID;a.rel='sponsored nofollow noopener';a.target='_blank';a.textContent='Zu Amazon (Anzeige)';a.setAttribute('aria-label',e.querySelector('h3').textContent+' bei Amazon');e.append(a)});
   document.getElementById('hinweis').hidden=!c.length;
 }
 }
