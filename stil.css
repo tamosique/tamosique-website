@@ -1,0 +1,38 @@
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-500-italic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+:root{--teal:#3d7f8a;--t2:#4a8d98;--gold:#d2ad67;--gt:#f0cf8e;--line:rgba(255,255,255,.28);--ink:#1a1a1a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;color-scheme:dark;background:var(--teal);color:#fff;font:600 16px/1.65 Montserrat,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}a{color:inherit}img{display:block;width:100%;height:auto}
+h1{font:500 clamp(46px,7.4vw,96px)/1 "Cormorant Garamond",Georgia,serif;text-wrap:balance}
+h1 em{color:var(--gt);display:block}
+h2{font:700 clamp(23px,3vw,34px)/1.2 Montserrat,"Segoe UI",sans-serif;letter-spacing:.04em;text-transform:uppercase}
+h3{font-weight:800;font-size:15px;line-height:1.35;letter-spacing:.06em;text-transform:uppercase}
+.w{max-width:1200px;margin:auto;padding-inline:clamp(20px,4vw,48px)}
+.top{position:sticky;top:0;z-index:9;background:rgba(61,127,138,.97);border-bottom:.5px solid var(--line)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px}
+.logo{font:700 19px/1 Montserrat,"Segoe UI",sans-serif;letter-spacing:.2em;text-decoration:none;padding-block:14px}
+nav{display:flex;gap:30px;overflow-x:auto;scrollbar-width:none}nav a{flex:none;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding-block:14px}nav a:hover,nav a[aria-current]{color:var(--gt)}
+.hero{text-align:center;padding:clamp(64px,10vw,130px) 20px clamp(48px,7vw,90px)}
+.hero p{max-width:30em;margin:26px auto 0;font-size:17px}.hero .act{justify-content:center;margin-top:32px}
+.eb{font-size:12px!important;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gt);margin:0 auto 24px!important}
+.act{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:13px 24px;border-radius:2px;background:var(--gold);color:var(--ink);font-weight:800;font-size:15px;line-height:1.25;text-align:center;text-decoration:none}.btn:hover{background:#dfbe7e}
+.btn.o{background:none;color:#fff;box-shadow:inset 0 0 0 1px #fff}.btn.o:hover{background:rgba(255,255,255,.12)}
+.soc{background:var(--t2);border-block:.5px solid var(--line)}.soc .w{display:flex;flex-wrap:wrap;justify-content:center;gap:0 34px;padding-block:8px}
+.soc a{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding-block:14px}.soc a:hover{color:var(--gt)}.soc svg{width:16px;height:16px;fill:currentColor}
+.sec{padding-block:clamp(56px,7vw,96px)}
+.hd{display:flex;align-items:flex-start;gap:clamp(16px,2.4vw,32px);padding-bottom:26px;margin-bottom:clamp(24px,3.4vw,44px);border-bottom:.5px solid var(--line)}
+.hd>span{flex:none;font:500 clamp(44px,6vw,76px)/.8 "Cormorant Garamond",Georgia,serif;color:rgba(255,255,255,.42);font-variant-numeric:lining-nums}.hd p{max-width:36em;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.card{background:var(--t2);border:.5px solid var(--line);padding:clamp(20px,2.4vw,32px);display:flex;flex-direction:column;gap:14px}
+.card p{flex:1}.card h3+p{margin-top:-4px}.card img{margin-bottom:6px}
+.more{font-size:14px;font-weight:800;color:var(--gt);text-decoration:none;border-bottom:1px solid var(--gt);padding:10px 0 7px;align-self:flex-start}.more:hover{color:#fff}
+:focus-visible{outline:3px solid var(--gt);outline-offset:3px}
+footer{border-top:.5px solid var(--line);padding-block:36px;font-size:14px}footer .w{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}footer .logo{margin-right:auto}footer a:not(.logo){text-decoration:none;padding-block:10px}footer a:hover{color:var(--gt)}
+@media(max-width:760px){
+.top .w{flex-direction:column;align-items:flex-start;gap:0;padding-top:6px}.top nav{gap:22px;width:calc(100% + 20px);padding-right:20px}.top nav a{font-size:11.5px;letter-spacing:.1em;padding-block:10px 13px}.logo{padding-block:10px 4px}
+html{scroll-padding-top:110px}.hero .btn{width:100%}.soc .w{gap:0 24px}footer .logo{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
