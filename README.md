@@ -1,3 +1,3 @@
 # tamosique-website
-## Galerie für Bruno
-`bruno.html` (tamosique.de/bruno) zeigt 17 Bilder von Bruno Dubickas. Bilder in `bilder/bruno/`: `NN.webp` groß, `NN-k.webp` klein. Verlinkt von linktr.ee/dubickas, nicht aus dem Tamosique-Menü.
+## Seite für Bruno Dubickas
+`bruno.html` (EN, /bruno) und `bruno-de.html` (DE, /bruno-de): Bodypainting, Festivals, Angebot, Gemälde (#paintings), Buchung (#book, baut eine WhatsApp-Nachricht, speichert nichts). Bilder in `bilder/bruno/`: `NN*.webp` Gemälde, `bp*.webp` Bodypainting. Verlinkt von linktr.ee/dubickas, nicht aus dem Tamosique-Menü.
